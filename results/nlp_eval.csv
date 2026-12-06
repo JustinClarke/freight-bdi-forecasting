@@ -1,0 +1,31 @@
+task,method,metric,value
+freight_effect,Majority baseline (always 'none'),accuracy,0.665
+freight_effect,Majority baseline (always 'none'),macro_f1,0.2663
+freight_effect,Keyword rate words,accuracy,0.66
+freight_effect,Keyword rate words,macro_f1,0.3546
+freight_effect,Plain FinBERT (tone as effect),accuracy,0.55
+freight_effect,Plain FinBERT (tone as effect),macro_f1,0.4698
+freight_effect,Zero-shot (NLI),accuracy,0.675
+freight_effect,Zero-shot (NLI),macro_f1,0.3961
+freight_effect,Fine-tuned FinBERT,accuracy,0.685
+freight_effect,Fine-tuned FinBERT,macro_f1,0.6211
+freight_effect,TF-IDF + LogReg,accuracy,0.665
+freight_effect,TF-IDF + LogReg,macro_f1,0.5205
+finbert_tone,Plain FinBERT,accuracy,0.625
+finbert_tone,Plain FinBERT,macro_f1,0.6273
+finbert_tone,Majority baseline,accuracy,0.36
+disruption,Keyword list,precision,0.6923
+disruption,Keyword list,recall,0.9231
+disruption,Keyword list,f1,0.7912
+disruption,Zero-shot topic,precision,0.8387
+disruption,Zero-shot topic,recall,0.6667
+disruption,Zero-shot topic,f1,0.7429
+relevance,Always relevant,accuracy,0.67
+relevance,Always relevant,f1,0.8024
+relevance,Always relevant,macro_f1,0.4012
+relevance,Zero-shot topic,accuracy,0.66
+relevance,Zero-shot topic,f1,0.7405
+relevance,Zero-shot topic,macro_f1,0.6239
+relevance,Fine-tuned FinBERT,accuracy,0.765
+relevance,Fine-tuned FinBERT,f1,0.8315
+relevance,Fine-tuned FinBERT,macro_f1,0.7216

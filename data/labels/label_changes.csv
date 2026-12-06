@@ -1,0 +1,23 @@
+hid,headline,column,old,new,reason
+6730,Ukraine needs more air defences to protect grain exports – Zelenskiy,freight_effect,none,down,Black Sea rule: grain exports under threat = down
+5562,"Russia threatens to pull out of Ukraine grain deal, raising fears about global food security",freight_effect,up,down,Black Sea rule: deal threatened = down
+10311,"EuroDry signs contract for the construction of two modern 63,500 DWT Ultramax bulk carriers",freight_effect,down,none,Fleet rule: small (2-ship) order = none
+9336,India’s fuel exports to Europe shift entirely to longer route around Africa amid attacks on ships in Red Sea,freight_effect,up,none,Tanker-only (fuel exports) = none
+13127,Japan's Imabari delivers LNG-fuelled Capesize bulker,freight_effect,down,none,Fleet rule: single delivery = none
+7931,Tragedy Strikes Baltimore as Ship Crashes Into Francis Scott Key Bridge,freight_effect,up,down,Exports-at-source rule: Baltimore port closed = down
+9912,Do Russian attacks on foreign-flagged ships in the Black Sea violate laws of naval warfare?,freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+6062,Turkey's president is meeting Putin in a bid to revive the Black Sea grain deal. Here's what's at stake,freight_effect,down,none,"Revival attempt of grain deal, outcome unclear = none"
+2127,Ukraine crisis jeopardises Middle East's Black Sea wheat supply,freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+14533,Romania Destroys Drone In Black Sea,is_disruption,0,1,"War incident in Black Sea, topic disruption; align with similar rows"
+5012,Maran Dry’s first LNG-fuelled Newcastlemaxes delivered,freight_effect,down,none,Fleet rule: single owner first deliveries = none
+5662,Ukraine threatens Russian Black Sea ships in tit-for-tat move against Moscow,freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+14573,The return of Red Sea shipping: 3 scenarios for Chinese trade,freight_effect,down,none,"Red Sea rule: return only scenarios, outcome unclear = none"
+3035,Sea mines: the deadly danger lurking in Ukraine’s waters,freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+2087,"More vessels attacked, detained as Russian invasion's spillover into shipping expands",freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+10164,Protesters scale back blockade of world’s biggest coal port but NSW police ready for mass ‘disruption’ at Newcastle,freight_effect,up,none,Export port blockade is down not up; scaled back = mixed -> none
+6532,BLACK SEA GRAIN DEAL : A GEOPOLITICAL ETLM PERSPECTIVE,is_disruption,0,1,Black Sea grain rule: is_disruption = 1 either way
+15000,Seafarers Killed and Injured as Russia Strikes Two Ships Near Ukraine,freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+6740,"Black Sea Storm Halts Oil and Grain Ports in Russia, Ukraine",freight_effect,up,down,Exports-at-source rule: grain export ports halted = down
+6389,Historic Amazon drought halts some grain barge navigation,freight_effect,up,down,Exports-at-source rule: low river water stopping barges = down
+10608,Sea mine drifts into Turkish Black Sea coast near Istanbul | Daily Sabah,freight_effect,up,down,Black Sea rule: threat/attack/closure stops exports = down
+5079,"Agriculture: The Black Sea Grain Initiative is approaching a critical moment, with potentially large impacts on global agricultural prices",freight_effect,none,down,Black Sea rule: deal at risk = down

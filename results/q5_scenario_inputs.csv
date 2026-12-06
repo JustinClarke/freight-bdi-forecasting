@@ -1,0 +1,13 @@
+,"best (calm news, stable oil)",base (latest test day),"worst (heavy disruption, oil +10%)"
+vlsfo_chg5,0,-0.026187,0.1
+brent_chg5,0,0.13264,0.1
+finbert_sent_rel,0.081696,-0.12516,-0.25763
+ft_effect,-0.050593,0.26398,0.23892
+ft_up_share,0.2,0.51327,0.44118
+ft_down_share,0.32,0.16814,0.12245
+zs_disrupt_share,0.040816,0.2197,0.25333
+finbert_sent_rel_l5,0.081018,-0.057756,-0.25981
+ft_effect_l5,-0.050593,0.31877,0.24269
+ft_up_share_l5,0.2,0.56098,0.44444
+ft_down_share_l5,0.32,0.18293,0.1224
+zs_disrupt_share_l5,0.040816,0.14737,0.25581

@@ -1,0 +1,19 @@
+headline,sentiment,ft_effect,ft_p_up,ft_p_down,ft_p_none,ft_p_relevant,is_disruption,scenario
+Capesize rates surge as Brazilian iron ore shipments hit record high,0.8538296,up,0.91490376,0.06757994,0.017516274,0.9962513,0,bullish
+Panamax earnings jump on strong grain exports from South America,0.8482046,up,0.87847996,0.09684686,0.024673155,0.99573106,0,bullish
+"Houthi attacks force bulk carriers to divert around Cape of Good Hope, tightening vessel supply",-0.94206965,up,0.9267312,0.049576372,0.023692334,0.99629825,1,bullish
+China steel mills ramp up iron ore imports ahead of restocking season,0.79919034,up,0.62219703,0.35015494,0.02764798,0.9958806,0,bullish
+Red Sea disruption lifts dry bulk freight rates to multi-month highs,-0.6974823,up,0.77565366,0.20235409,0.021992246,0.9967146,1,bullish
+"Port congestion in Australia delays Capesize loadings, supporting rates",-0.9469505,up,0.5519478,0.43381584,0.014236372,0.9954201,1,bullish
+Capesize rates slump as China iron ore demand weakens,-0.96224123,down,0.03929354,0.94762814,0.013078315,0.99512106,0,bearish
+China steel output falls as property slump deepens,-0.9590531,down,0.037715297,0.9471018,0.015182992,0.99615794,0,bearish
+Dry bulk orderbook swells as owners order 40 new Kamsarmaxes,0.79731435,down,0.20730671,0.78207254,0.010620672,0.99529654,0,bearish
+"Iron ore port stocks in China climb to record, cutting demand for Capesize shipments",-0.9279258,down,0.23955564,0.75040245,0.010041819,0.9959121,0,bearish
+Supramax earnings tumble amid weak coal imports into India,-0.9631546,down,0.029922642,0.9483339,0.021743372,0.99454194,0,bearish
+"Panama Canal drought eases, restoring normal transits for bulk carriers",0.9139389,down,0.211728,0.71675605,0.071516,0.9946942,1,bearish
+Port of Rotterdam publishes monthly container throughput statistics,-0.03365787,none,0.09210999,0.019676976,0.88821304,0.9700351,0,neutral
+Shipping company appoints new chief financial officer,-0.014587443,none,0.013010041,0.037025806,0.94996417,0.010635959,0,neutral
+Port of Santos publishes weekly vessel arrival schedule,-0.027581343,none,0.074883595,0.014845236,0.9102712,0.016604276,0,neutral
+Port of Singapore announces scheduled berth maintenance,-0.17419723,none,0.035732996,0.024581999,0.93968505,0.9912265,0,neutral
+Classification society publishes annual report on vessel safety,-0.045129187,none,0.030264672,0.023394246,0.9463411,0.018646156,0,neutral
+Local bakery wins award for best sourdough bread,0.89086705,none,0.3082326,0.06439331,0.62737405,0.014433194,0,neutral

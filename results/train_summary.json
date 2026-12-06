@@ -1,0 +1,30 @@
+{
+  "verdict": "Ridge verdict: news set picked by train CV = news_old; test RMSE(ret) 0.0884 vs naive 0.0970, dir. acc 58.1% -> PASS: good enough (4/5 Ridge news sets would pass on test)",
+  "ridge_pass": true,
+  "best_q1": [
+    "ridge",
+    "base"
+  ],
+  "best_q1_news": [
+    "xgb",
+    "news_new_extra"
+  ],
+  "best_family": "ridge",
+  "best_gui": [
+    "xgb",
+    "gui"
+  ],
+  "best_q3": [
+    "logit",
+    "base"
+  ],
+  "best_q4": [
+    "xgb",
+    "market"
+  ],
+  "best_tree": [
+    "tree",
+    "base"
+  ],
+  "r2_train_q2": 0.35025678765669077
+}

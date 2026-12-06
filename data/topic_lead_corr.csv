@@ -1,0 +1,43 @@
+feature,topic_name,mean_share,r_bdi_chg_next,r_spike_4w,max_abs_r
+topic_22,"ammonia, hydrogen, fuel, marine",0.0055,0.0656,0.19,0.19
+topic_26,"bhp, ban, ore, iron ore",0.0006,0.1508,0.0297,0.1508
+topic_0,"coal, energy, exports, imports",0.1556,-0.1456,0.0105,0.1456
+emb_pc3,,,-0.1414,-0.0738,0.1414
+topic_20,"suez, suez canal, canal, transits",0.0041,0.0064,0.1365,0.1365
+topic_15,"vale, vales, oman, iron",0.0131,0.1264,0.0705,0.1264
+emb_pc1,,,-0.1229,0.022,0.1229
+topic_3,"black, black sea, sea, russian",0.0537,0.1209,0.0557,0.1209
+topic_6,"panama, panama canal, canal, drought",0.0345,0.1069,0.0465,0.1069
+topic_1,"bulk, dry, shipping, dry bulk",0.074,-0.105,-0.0423,0.105
+topic_8,"bunker, fuel, marine, bunkering",0.0266,-0.1016,-0.058,0.1016
+emb_pc6,,,-0.0949,0.0941,0.0949
+topic_27,"sails, wind, carrier, propulsion",0.0052,0.0947,0.0623,0.0947
+topic_9,"red sea, red, sea, sea crisis",0.0277,-0.0216,-0.0906,0.0906
+emb_pc8,,,-0.0324,0.0906,0.0906
+emb_pc5,,,-0.0047,-0.0899,0.0899
+topic_17,"strike, port strike, port, workers",0.0088,-0.044,-0.0886,0.0886
+topic_5,"houthis, houthi, red sea, red",0.0348,0.055,-0.0802,0.0802
+topic_29,"hormuz, strait hormuz, strait, saudi",0.0004,-0.0249,0.0765,0.0765
+emb_pc4,,,-0.0161,0.0697,0.0697
+emb_pc7,,,0.0686,0.0099,0.0686
+topic_14,"simandou, guinea, ore, iron ore",0.0114,-0.0638,-0.0494,0.0638
+topic_10,"rio, tinto, rio tinto, pilbara",0.022,-0.059,-0.023,0.059
+topic_11,"trade, china, australia, tariffs",0.0175,0.0551,0.0055,0.0551
+topic_2,"steel, iron, iron ore, ore",0.0742,0.0093,0.0491,0.0491
+topic_24,"results, check, financial, quarter",0.0035,-0.0491,-0.002,0.0491
+topic_23,"river, levels, river levels, low",0.0067,-0.0009,-0.0435,0.0435
+topic_12,"suez, suez canal, canal, given",0.022,0.0339,0.0435,0.0435
+topic_13,"congestion, port congestion, port, singapore",0.0161,-0.0106,0.042,0.042
+emb_pc2,,,0.0094,-0.0412,0.0412
+emb_pc9,,,0.0352,0.0288,0.0352
+topic_outlier,outlier (no clear topic),0.2561,0.0038,0.0349,0.0349
+topic_7,"grain, ukraine, russia, ukrainian",0.0454,0.0038,-0.0345,0.0345
+topic_28,"vancouver, port, canadas, vancouver port",0.0036,-0.0242,-0.0325,0.0325
+topic_21,"grain, terminal, grain terminal, port",0.0059,-0.0085,-0.0316,0.0316
+topic_19,"rio, rio tinto, tinto, train",0.0085,-0.016,-0.0273,0.0273
+emb_pc10,,,0.0238,0.0126,0.0238
+topic_18,"greek, owner, greeces, shipowner",0.005,-0.0079,-0.0187,0.0187
+topic_25,"cranes, apm terminals, apm, super",0.0042,-0.0149,0.012,0.0149
+topic_16,"nyk, dualfuel, lng, lngfueled",0.01,-0.0101,0.0136,0.0136
+topic_4,"wheat, soybean, corn, export",0.0406,-0.0067,0.0129,0.0129
+topic_30,"port, terminal, dp, dp world",0.0028,0.0124,-0.0102,0.0124

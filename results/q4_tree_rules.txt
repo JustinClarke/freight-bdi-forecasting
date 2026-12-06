@@ -1,0 +1,34 @@
+Decision tree for spike_20d, feature set 'base' (raw, unscaled values).
+weights = [no spike, spike] after class_weight='balanced'
+
+|--- bdi <= 1753.500
+|   |--- smx_ret5 <= 0.005
+|   |   |--- bdi_ret20 <= -0.106
+|   |   |   |--- bdi_ret1 <= -0.022
+|   |   |   |   |--- weights: [45.036, 30.756] class: 0
+|   |   |   |--- bdi_ret1 >  -0.022
+|   |   |   |   |--- weights: [32.911, 99.366] class: 1
+|   |   |--- bdi_ret20 >  -0.106
+|   |   |   |--- pmx_ret5 <= -0.023
+|   |   |   |   |--- weights: [39.839, 4.732] class: 0
+|   |   |   |--- pmx_ret5 >  -0.023
+|   |   |   |   |--- weights: [29.446, 18.927] class: 0
+|   |--- smx_ret5 >  0.005
+|   |   |--- bdi_ret20 <= 0.002
+|   |   |   |--- weights: [4.330, 76.890] class: 1
+|   |   |--- bdi_ret20 >  0.002
+|   |   |   |--- weights: [25.982, 62.695] class: 1
+|--- bdi >  1753.500
+|   |--- bdi_ret1 <= 0.014
+|   |   |--- bdi_vol20 <= 0.019
+|   |   |   |--- weights: [23.384, 41.402] class: 1
+|   |   |--- bdi_vol20 >  0.019
+|   |   |   |--- smx_ret5 <= 0.034
+|   |   |   |   |--- weights: [175.812, 31.939] class: 0
+|   |   |   |--- smx_ret5 >  0.034
+|   |   |   |   |--- weights: [38.107, 30.756] class: 0
+|   |--- bdi_ret1 >  0.014
+|   |   |--- bdi_ret20 <= 0.122
+|   |   |   |--- weights: [17.321, 50.866] class: 1
+|   |   |--- bdi_ret20 >  0.122
+|   |   |   |--- weights: [52.830, 36.671] class: 0
