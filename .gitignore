@@ -1,1 +1,23 @@
-/.DS_Store
+# macOS and editor metadata
+.DS_Store
+.AppleDouble
+._*
+.idea/
+.vscode/
+
+# Python artifacts and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Resumable scraper state (the source CSV remains tracked)
+data/.scrape_progress.json
+
+# Local model downloads and temporary files
+freight_models/
+*.tmp
+*.log

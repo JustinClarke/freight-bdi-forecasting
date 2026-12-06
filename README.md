@@ -34,6 +34,25 @@ Built on Python 3.14 (macOS), CPU only. The two fine-tuned models must exist in
 `~/freight_models/{effect,relevance}` (kept outside the project folder to keep iCloud light).
 Recreate them with `make finetune`.
 
+## Explore the project
+
+For a quick walkthrough, follow this order:
+
+1. Read this overview and the headline results above.
+2. Open the executed [notebook](notebooks/freight_nlp_bdi.html) for the analysis narrative, or
+   [the notebook source](notebooks/freight_nlp_bdi.ipynb) to inspect and rerun the work.
+3. Read [model results](notes/model-results.md), then [NLP evaluation](notes/nlp-evaluation.md) and
+   [topic findings](notes/topic-findings.md) for the supporting evidence.
+4. Trace the processing steps in `scripts/`, using each script's Input/Output/Usage header and the
+   [build plan](notes/build-plan.md) as a map.
+5. Run the app with `make app`; its input and feature contract is in
+   [gui_contract.md](models/gui_contract.md).
+
+The folders follow the data flow: `scripts/` creates and analyzes `data/`; model scripts write
+`models/` and `results/`; the app and notebook consume those outputs. Files in `data/`, `models/`,
+and `results/` are checked-in reference inputs and outputs so the analysis and app can be explored
+without rerunning slow model downloads or network collection.
+
 ## The app
 
 A Streamlit app with a left menu: **Overview**, **Try your headlines**, **How it works**, **Model accuracy**.
@@ -71,14 +90,14 @@ scrape_headlines -> score_headlines (FinBERT, keywords) -> zeroshot_headlines
 
 | Folder | Contents |
 |---|---|
-| `app/` | Streamlit app and its logic tests |
-| `scripts/` | Every pipeline step; each file has an Input/Output/Usage docstring |
-| `data/` | Headlines (raw, scored, fine-tuned labels), prices, `daily.csv`, 600 LLM labels in `labels/` |
-| `models/` | Small saved sklearn/XGBoost models and the app contract |
-| `results/` | Metrics, charts and tables behind the notes |
-| `notebooks/` | The full story, executed (`.ipynb` + `.html`) |
-| `notes/` | Plain-language write-ups: [project-log](notes/project-log.md), [build-plan](notes/build-plan.md), [model-results](notes/model-results.md), [finetune-results](notes/finetune-results.md), [nlp-evaluation](notes/nlp-evaluation.md), [gui-sensitivity](notes/gui-sensitivity.md), [demo-rehearsal](notes/demo-rehearsal.md) |
-| `_archive/` | Earlier Databricks-era code, kept for reference |
+| `app/` | Streamlit interface and app logic checks |
+| `scripts/` | Scraping, NLP scoring, feature building, training, and evaluation pipeline |
+| `data/` | Source/reference CSVs, labeled examples, and derived modeling tables; embeddings are the large `.npy` input |
+| `models/` | Saved models required by the app and the app's feature contract |
+| `results/` | Generated metrics, plots, tables, and scenario outputs used by the write-ups |
+| `notebooks/` | Executed analysis in editable `.ipynb` and browseable `.html` forms |
+| `notes/` | Project log, [build plan](notes/build-plan.md), [model results](notes/model-results.md), [finetuning](notes/finetune-results.md), [NLP evaluation](notes/nlp-evaluation.md), [GUI sensitivity](notes/gui-sensitivity.md), and [demo rehearsal](notes/demo-rehearsal.md) |
+| `_archive/` | Historical Databricks-era exports; retained for provenance, not part of the current run path |
 
 ## Rebuilding
 
